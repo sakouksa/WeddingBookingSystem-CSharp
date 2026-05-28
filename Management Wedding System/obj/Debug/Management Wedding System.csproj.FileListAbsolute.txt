@@ -1,0 +1,30 @@
+D:\C#\WindownFormProject_UHST\Management Wedding System\Management Wedding System\bin\Debug\Management Wedding System.exe.config
+D:\C#\WindownFormProject_UHST\Management Wedding System\Management Wedding System\bin\Debug\Management Wedding System.exe
+D:\C#\WindownFormProject_UHST\Management Wedding System\Management Wedding System\bin\Debug\Management Wedding System.pdb
+D:\C#\WindownFormProject_UHST\Management Wedding System\Management Wedding System\obj\Debug\Management Wedding System.csproj.AssemblyReference.cache
+D:\C#\WindownFormProject_UHST\Management Wedding System\Management Wedding System\obj\Debug\Management_Wedding_System.Properties.Resources.resources
+D:\C#\WindownFormProject_UHST\Management Wedding System\Management Wedding System\obj\Debug\Management Wedding System.csproj.GenerateResource.cache
+D:\C#\WindownFormProject_UHST\Management Wedding System\Management Wedding System\obj\Debug\Management Wedding System.csproj.CoreCompileInputs.cache
+D:\C#\WindownFormProject_UHST\Management Wedding System\Management Wedding System\obj\Debug\Management Wedding System.exe
+D:\C#\WindownFormProject_UHST\Management Wedding System\Management Wedding System\obj\Debug\Management Wedding System.pdb
+D:\C#\WindownFormProject_UHST\Management Wedding System\Management Wedding System\obj\Debug\Management_Wedding_System.FormMain.resources
+D:\C#\WindownFormProject_UHST\Management Wedding System\Management Wedding System\obj\Debug\Management_Wedding_System.FormNew.resources
+D:\C#\WindownFormProject_UHST\Management Wedding System\Management Wedding System\obj\Debug\Management_Wedding_System.FormOpen.resources
+D:\C#\WindownFormProject_UHST\Management Wedding System\Management Wedding System\obj\Debug\Management_Wedding_System.FormSetPassword.resources
+D:\C#\WindownFormProject_UHST\Management Wedding System\Management Wedding System\obj\Debug\Management_Wedding_System.FormSetUp.resources
+D:\C#\WindownFormProject_UHST\Management Wedding System\Management Wedding System\obj\Debug\Management_Wedding_System.FormLogin.resources
+D:\C#\Management Wedding System\Management Wedding System\bin\Debug\Management Wedding System.exe.config
+D:\C#\Management Wedding System\Management Wedding System\bin\Debug\Management Wedding System.exe
+D:\C#\Management Wedding System\Management Wedding System\bin\Debug\Management Wedding System.pdb
+D:\C#\Management Wedding System\Management Wedding System\obj\Debug\Management Wedding System.csproj.AssemblyReference.cache
+D:\C#\Management Wedding System\Management Wedding System\obj\Debug\Management_Wedding_System.FormLogin.resources
+D:\C#\Management Wedding System\Management Wedding System\obj\Debug\Management_Wedding_System.FormNew.resources
+D:\C#\Management Wedding System\Management Wedding System\obj\Debug\Management_Wedding_System.FormOpen.resources
+D:\C#\Management Wedding System\Management Wedding System\obj\Debug\Management_Wedding_System.FormSetPassword.resources
+D:\C#\Management Wedding System\Management Wedding System\obj\Debug\Management_Wedding_System.FormSetUp.resources
+D:\C#\Management Wedding System\Management Wedding System\obj\Debug\Management_Wedding_System.Properties.Resources.resources
+D:\C#\Management Wedding System\Management Wedding System\obj\Debug\Management Wedding System.csproj.GenerateResource.cache
+D:\C#\Management Wedding System\Management Wedding System\obj\Debug\Management Wedding System.csproj.CoreCompileInputs.cache
+D:\C#\Management Wedding System\Management Wedding System\obj\Debug\Management Wedding System.exe
+D:\C#\Management Wedding System\Management Wedding System\obj\Debug\Management Wedding System.pdb
+D:\C#\Management Wedding System\Management Wedding System\obj\Debug\Management_Wedding_System.MainForm.resources
